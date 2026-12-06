@@ -1,0 +1,10 @@
+# Keep the app self-contained: no telemetry, no outbound calls.
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f9f9f9"
+textColor = "#191919"

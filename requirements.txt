@@ -1,0 +1,9 @@
+# Runtime: the visualiser does its own maths, so there is no deep-learning
+# framework here -- no torch, no tensorflow, on purpose.
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+streamlit>=1.30
+
+# Development
+pytest>=7.4
